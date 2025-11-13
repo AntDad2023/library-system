@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 图书借阅系统
 
 一个现代化的图书借阅管理系统，采用前后端分离架构，使用React + TypeScript + Express + Supabase技术栈。
@@ -182,3 +183,6 @@ MIT License
 - 📱 借阅和归还功能
 - 🎨 现代化UI设计
 - 🔒 完整的权限控制
+=======
+# library-system
+>>>>>>> 118ad62b7d29015dac48c4bc88d95d3e86330b61
