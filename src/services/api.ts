@@ -1,6 +1,6 @@
 import { Book, Category, BorrowRecord, ApiResponse } from '../types';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001/api';
+const API_BASE_URL = import.meta.env.PROD ? '/api' : (import.meta.env.VITE_API_URL || 'http://localhost:3001/api');
 
 // API工具函数
 async function fetchApi<T>(url: string, options?: RequestInit): Promise<T> {
